@@ -1,0 +1,241 @@
+/* src/rutas.css */
+
+.rx-itinerary {
+  background: #fff;
+  color: #111;
+}
+
+.rx-hero {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+}
+
+.rx-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.rx-hero__shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.15));
+}
+
+.rx-hero__inner {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  gap: 10px;
+  padding: 0 8vw;
+  max-width: 1100px;
+}
+
+.rx-hero__title {
+  color: #fff;
+  font-size: clamp(28px, 3.6vw, 44px);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.rx-hero__subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(14px, 1.6vw, 18px);
+  max-width: 62ch;
+  line-height: 1.45;
+}
+
+.rx-hero__meta {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+}
+
+.rx-intro {
+  padding: 28px 8vw 10px;
+}
+
+.rx-intro__wrap {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  gap: 14px;
+}
+
+.rx-intro__p {
+  color: #333;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.rx-slogan {
+  padding: 18px 8vw 26px;
+  text-align: center;
+}
+
+.rx-slogan__text {
+  font-size: clamp(28px, 4vw, 56px);
+  color: #e5547a;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.rx-grid {
+  padding: 0 8vw 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 980px) {
+  .rx-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 620px) {
+  .rx-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.rx-daycard {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  height: 240px;
+  background: #111;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.rx-daycard__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform: scale(1.02);
+  transition: transform 260ms ease;
+}
+
+.rx-daycard__titlebox {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 14px 14px 12px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.62));
+}
+
+.rx-daycard__l1 {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.rx-daycard__l2 {
+  margin: 2px 0 0;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.rx-daycard__overlay {
+  position: absolute;
+  inset: 0;
+  padding: 16px 16px 16px;
+  background: rgba(0, 0, 0, 0.68);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 220ms ease, transform 220ms ease;
+  display: grid;
+  align-content: center;
+}
+
+.rx-daycard__text {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92);
+  line-height: 1.55;
+  font-size: 14px;
+}
+
+.rx-daycard:hover .rx-daycard__overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.rx-daycard:hover .rx-daycard__img {
+  transform: scale(1.06);
+}
+
+.rx-wrap{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.rx-cta{
+  position: relative;
+  padding: 90px 0 100px;        
+  margin-top: 80px;             
+  background: #fff;
+  border-top: 2px solid #e6e6e6;
+  overflow: hidden;
+}
+
+.rx-cta::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:1200px;
+  max-width:100%;
+  height:3px;
+  background:#e5547a;
+}
+
+.rx-cta::after{
+  content:"旅";                
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  font-size:180px;
+  font-weight:700;
+  color:#e5547a;
+  opacity:0.06;                 
+  pointer-events:none;
+}
+
+.rx-cta__wrap{
+  position:relative;
+  max-width:900px;
+  margin:0 auto;
+  text-align:center;
+  display:grid;
+  gap:14px;
+}
+
+.rx-cta__title{
+  font-size:28px;
+  font-weight:700;
+  margin:0;
+  line-height:1.25;
+}
+
+.rx-cta__underline{
+  border-bottom:3px solid #e5547a;
+  padding-bottom:2px;
+}
+
+.rx-cta__text{
+  margin:0;
+  font-size:16px;
+  color:#555;
+  line-height:1.6;
+}
